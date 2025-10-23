@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/ui">
+        <file>qml/AppState.qml</file>
+        <file>qml/MainDisplay.qml</file>
+        <file>qml/TouchDisplay.qml</file>
+        <file>qml/GraphExp.qml</file>
+    </qresource>
+    <qresource prefix="/assets">
+        <file>assets/nostress.jpg</file>
+    </qresource>
+</RCC>
